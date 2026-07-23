@@ -44,7 +44,7 @@ jobs:
         run: >-
           pytest --cov=pycache --cov-report=term-missing
           --cov-report=xml --cov-fail-under=90
-      - uses: codecov/codecov-action@v5
+      - uses: codecov/codecov-action@v7
         if: matrix.python-version == '3.12'
         with:
           files: coverage.xml
