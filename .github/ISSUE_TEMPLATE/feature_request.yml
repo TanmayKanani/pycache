@@ -1,0 +1,20 @@
+name: Feature request
+description: Propose a focused capability or extension point
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: Which concrete use case is not supported?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed design
+      description: Include API, invariants and compatibility considerations.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Alternatives and tradeoffs

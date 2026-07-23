@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible PyCache defect
+title: "bug: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Provide a minimal script or failing test.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: PyCache version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Python and operating system
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true

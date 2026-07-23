@@ -1,0 +1,10 @@
+include README.md LICENSE CHANGELOG.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md
+include GITHUB_UPLOAD_GUIDE.md RELEASE_CHECKLIST.md RESUME_AND_INTERVIEW.md VALIDATION_REPORT.md
+include pyproject.toml setup.py Makefile
+recursive-include src *.py py.typed
+recursive-include tests *.py
+recursive-include docs *.md
+recursive-include examples *.py
+recursive-include benchmarks *.py *.md
+recursive-include benchmarks/results reference-*.json
+recursive-include .github *.yml *.md
