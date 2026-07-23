@@ -1,0 +1,65 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.41",
+    "processor": ""
+  },
+  "throughput": {
+    "operations": 40000,
+    "capacity": 500,
+    "operations_per_second": {
+      "functools_lru": 15221192.47,
+      "pycache_lru": 374294.73,
+      "pycache_lfu": 343645.98,
+      "pycache_wlfu": 331468.69,
+      "pycache_fifo": 361744.35
+    }
+  },
+  "hit_rate": {
+    "operations": 40000,
+    "capacity": 250,
+    "rates": {
+      "0.7": {
+        "lru": 0.216175,
+        "lfu": 0.30035,
+        "wlfu": 0.300425,
+        "fifo": 0.18945
+      },
+      "1.0": {
+        "lru": 0.5524,
+        "lfu": 0.633725,
+        "wlfu": 0.6372,
+        "fifo": 0.503875
+      },
+      "1.3": {
+        "lru": 0.850475,
+        "lfu": 0.878625,
+        "wlfu": 0.879275,
+        "fifo": 0.817325
+      }
+    }
+  },
+  "latency": {
+    "operations": 20000,
+    "mean_us": 1.819,
+    "p50_us": 1.372,
+    "p95_us": 1.562,
+    "p99_us": 27.732
+  },
+  "memory": {
+    "entries": 5000,
+    "payload_bytes": 64,
+    "tracked_bytes": 1268088,
+    "approx_bytes_per_entry_including_payload": 253.62,
+    "peak_bytes": 1268552
+  },
+  "contention": {
+    "threads": 8,
+    "total_operations": 40000,
+    "exact_ops_per_second": 78889.47,
+    "sharded_ops_per_second": 164633.96,
+    "sharded_speedup": 2.087,
+    "note": "CPython thread results include GIL and lock overhead."
+  }
+}
